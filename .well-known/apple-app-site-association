@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "VQMX392PL7.sachinh.com.accme",
+        "paths": ["*"]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["VQMX392PL7.sachinh.com.accme"]
+  }
+}
